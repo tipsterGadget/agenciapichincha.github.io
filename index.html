@@ -1,3 +1,4 @@
+```html
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -5,106 +6,253 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>AGENCIA PICHINCHA</title>
 
- <!-- Meta Pixel Code -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1469700720895437');
-fbq('track', 'PageView');
-</script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1469700720895437&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel Code -->
-     <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Meta Pixel Code -->
+  <script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1469700720895437');
+  fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=1469700720895437&ev=PageView&noscript=1"
+  /></noscript>
+  <!-- End Meta Pixel Code -->
+
   <meta name="facebook-domain-verification" content="5hpe2l3a85sc2df1ya6c6gimp0ya1j" />
+
   <style>
+    * {
+      box-sizing: border-box;
+    }
+
     body {
       margin: 0;
+      padding: 25px 18px;
       font-family: Arial, sans-serif;
-      background: linear-gradient(to bottom, #0f7a3a, #0b2a66);
+      background:
+        radial-gradient(circle at top, #126c43 0%, transparent 45%),
+        linear-gradient(160deg, #061b16, #071b36 65%, #030b18);
       color: white;
       text-align: center;
-      padding: 20px;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 450px;
+      margin: 0 auto;
+    }
+
+    .top-label {
+      display: inline-block;
+      padding: 8px 18px;
+      border: 1px solid rgba(124,255,0,.45);
+      border-radius: 30px;
+      color: #9aff46;
+      font-size: 12px;
+      font-weight: bold;
+      letter-spacing: 1.5px;
+      background: rgba(124,255,0,.08);
     }
 
     h1 {
-      font-size: 28px;
-      margin-top: 30px;
+      font-size: 27px;
+      line-height: 1.25;
+      margin: 24px 0 12px;
+      font-weight: 900;
     }
 
     .highlight {
-      color: #7CFF00;
-      font-weight: bold;
-      font-size: 24px;
+      color: #8dff35;
     }
 
-    p {
-      font-size: 16px;
-      line-height: 1.5;
+    .profile {
+      width: 125px;
+      height: 125px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #80f52b;
+      margin: 15px auto;
+      box-shadow: 0 0 25px rgba(124,255,0,.3);
+    }
+
+    .authorized {
+      color: #a3ff55;
+      font-size: 15px;
+      font-weight: bold;
+      letter-spacing: 2px;
       margin: 15px 0;
     }
 
+    .description {
+      color: #d5e4df;
+      font-size: 15px;
+      line-height: 1.6;
+      margin: 15px 5px 25px;
+    }
+
+    .platforms {
+      display: flex;
+      gap: 12px;
+      margin: 20px 0;
+    }
+
+    .platform {
+      flex: 1;
+      padding: 20px 8px;
+      border-radius: 16px;
+      background: linear-gradient(145deg, #132c36, #102039);
+      border: 1px solid rgba(255,255,255,.13);
+      box-shadow: 0 8px 20px rgba(0,0,0,.2);
+    }
+
+    .platform .icon {
+      font-size: 30px;
+      margin-bottom: 10px;
+    }
+
+    .platform h2 {
+      font-size: 16px;
+      margin: 5px 0;
+    }
+
+    .platform p {
+      font-size: 12px;
+      color: #b9cbc5;
+      margin: 7px 0 0;
+    }
+
     .benefits {
-      margin-top: 20px;
+      background: rgba(255,255,255,.06);
+      border: 1px solid rgba(255,255,255,.1);
+      border-radius: 16px;
+      padding: 15px;
+      margin-top: 22px;
     }
 
     .benefits p {
-      font-size: 18px;
-      margin: 10px 0;
+      font-size: 15px;
+      margin: 13px 0;
+      color: #f1f7f3;
     }
 
     .btn {
-      display: inline-block;
-      margin-top: 30px;
-      padding: 15px 25px;
-      background-color: #25D366;
-      color: white;
-      font-size: 18px;
-      border-radius: 30px;
+      display: block;
+      margin: 25px auto 15px;
+      padding: 17px 15px;
+      width: 100%;
+      background: linear-gradient(90deg, #20c966, #38e67b);
+      color: #062616;
+      font-size: 17px;
+      border-radius: 12px;
       text-decoration: none;
-      font-weight: bold;
+      font-weight: 900;
+      box-shadow: 0 5px 22px rgba(37,211,102,.28);
+      transition: all .25s ease;
+      animation: pulse 2s infinite;
     }
 
     .btn:hover {
-      background-color: #1ebe5d;
+      transform: translateY(-3px);
+      box-shadow: 0 8px 28px rgba(37,211,102,.45);
+    }
+
+    @keyframes pulse {
+      0%, 100% {
+        box-shadow: 0 5px 18px rgba(37,211,102,.25);
+      }
+      50% {
+        box-shadow: 0 5px 28px rgba(37,211,102,.55);
+      }
+    }
+
+    .footer {
+      color: #849a91;
+      font-size: 11px;
+      margin-top: 25px;
+      line-height: 1.5;
+    }
+
+    @media(max-width:350px) {
+      h1 { font-size: 23px; }
+      .platform h2 { font-size: 14px; }
     }
   </style>
 </head>
 
 <body>
 
-  <h1>RECARGA Y RETIRA EN AGENCIA PICHINCHA TU AGENCIA DE CONFIANZA </h1>
-  <img src="https://imgur.com/N1FAHI9.jpg" 
-style="width:120px; height:120px; border-radius:50%; object-fit:cover; margin-top:20px;">
+  <div class="container">
 
-  <div class="highlight">🎰 AGENCIA AUTORIZADA 🎰</div>
+    <div class="top-label">AGENCIA DE RECARGAS</div>
 
-  <p>
-    Recarga tu cuenta y retira tus ganancias de forma rápida, segura y sin complicaciones.
-  </p>
+    <h1>
+      RECARGAS Y RETIROS
+      <span class="highlight">RÁPIDOS Y SEGUROS</span>
+    </h1>
 
-  <div class="benefits">
-    <p>💵 Recargas desde $1 🪙</p>
-    <p>💳 Retiros desde $5 💰 </p>
-    <p>✅ Atención inmediata</p>
+    <img
+      src="https://imgur.com/N1FAHI9.jpg"
+      class="profile"
+      alt="Agencia Pichincha"
+    >
+
+    <div class="authorized">
+      🎰 AGENCIA PICHINCHA 🎰
+    </div>
+
+    <p class="description">
+      Recarga tu cuenta y solicita tus retiros con atención personalizada.
+      Estamos aquí para ayudarte.
+    </p>
+
+    <div class="platforms">
+
+      <div class="platform">
+        <div class="icon">⚽</div>
+        <h2>ECUABET</h2>
+        <p>Recargas y retiros</p>
+      </div>
+
+      <div class="platform">
+        <div class="icon">🏆</div>
+        <h2>DORADOBET</h2>
+        <p>Recargas y retiros</p>
+      </div>
+
+    </div>
+
+    <div class="benefits">
+      <p>💵 Recargas desde $1</p>
+      <p>💳 Retiros desde $5</p>
+      <p>✅ Atención personalizada</p>
+      <p>⚡ Gestión rápida de solicitudes</p>
+    </div>
+
+    <a
+      href="https://wa.me/message/FSESZZKS7XKDP1"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="btn"
+    >
+      📲 RECARGA AQUÍ POR WHATSAPP
+    </a>
+
+    <div class="footer">
+      AGENCIA PICHINCHA<br>
+      Atención y soporte por WhatsApp.
+    </div>
+
   </div>
-
-  <!-- BOTÓN -->
-  <a href="https://wa.me/message/FSESZZKS7XKDP1" target="_blank" class="btn">
-    📲 RECARGA AQUÍ
-  </a>
 
   <!-- EVENTO PIXEL -->
   <script>
-    document.querySelector('.btn').addEventListener('click', function() { 
+    document.querySelector('.btn').addEventListener('click', function() {
       fbq('track', 'Lead');
       fbq('trackCustom', 'telegramJoinClick');
     });
@@ -112,3 +260,4 @@ style="width:120px; height:120px; border-radius:50%; object-fit:cover; margin-to
 
 </body>
 </html>
+```
